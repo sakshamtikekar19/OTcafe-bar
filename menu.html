@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — OT's Cafe & Bar | Food & Drinks | Thane West</title>
+  <meta name="description" content="Browse OT's Cafe & Bar full menu. North Indian, Continental, Italian, Chinese, Biryani, Beverages & Bar. Order online on Zomato & Swiggy for takeaway & delivery.">
+  <link rel="canonical" href="https://otscafebar.com/menu">
+
+  <link rel="stylesheet" href="dist/tailwind.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-charcoal text-cream font-body antialiased">
+
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 w-full z-50 bg-charcoal/95 backdrop-blur-lg border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <span class="text-gold font-heading text-2xl font-bold tracking-wider group-hover:text-gold-light transition-colors">OT's</span>
+          <span class="hidden sm:block text-cream/40 text-xs tracking-[0.2em] uppercase font-light">Cafe & Bar</span>
+        </a>
+
+        <div class="hidden lg:flex items-center gap-8">
+          <a href="index.html" class="text-cream/50 text-sm hover:text-gold transition-colors">Home</a>
+          <a href="index.html#about" class="text-cream/50 text-sm hover:text-gold transition-colors">About</a>
+          <a href="index.html#services" class="text-cream/50 text-sm hover:text-gold transition-colors">Services</a>
+          <a href="menu.html" class="text-gold text-sm font-medium border-b border-gold/50 pb-0.5">Menu</a>
+          <a href="index.html#gallery" class="text-cream/50 text-sm hover:text-gold transition-colors">Gallery</a>
+          <a href="index.html#contact" class="text-cream/50 text-sm hover:text-gold transition-colors">Contact</a>
+          <div class="flex flex-wrap gap-3">
+          <a href="https://www.zomato.com/mumbai/ots-cafe-bar-majiwada-thane-west-thane" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-gold text-charcoal rounded-full text-sm font-semibold hover:bg-gold-light transition-all">Zomato</a>
+          <a href="https://www.swiggy.com/city/mumbai/ots-cafe-and-bar-thane-rest1016511" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-gold text-charcoal rounded-full text-sm font-semibold hover:bg-gold-light transition-all">Swiggy</a>
+        </div>
+        </div>
+
+        <button id="mobile-menu-btn" class="lg:hidden text-cream/70 hover:text-gold p-2" aria-label="Menu">
+          <div class="hamburger"><span></span><span></span><span></span></div>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="lg:hidden mobile-menu-hidden">
+      <div class="glass-dark border-t border-white/5 px-6 py-8 space-y-1">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="index.html#about" class="mobile-nav-link">About</a>
+        <a href="index.html#services" class="mobile-nav-link">Services</a>
+        <a href="menu.html" class="mobile-nav-link text-gold">Menu</a>
+        <a href="index.html#gallery" class="mobile-nav-link">Gallery</a>
+        <a href="index.html#contact" class="mobile-nav-link">Contact</a>
+        <div class="flex flex-col sm:flex-row gap-3 justify-center mt-4">
+          <a href="https://www.zomato.com/mumbai/ots-cafe-bar-majiwada-thane-west-thane" target="_blank" rel="noopener noreferrer" class="text-center px-6 py-3 bg-gold text-charcoal rounded-full font-semibold text-sm">Zomato</a>
+          <a href="https://www.swiggy.com/city/mumbai/ots-cafe-and-bar-thane-rest1016511" target="_blank" rel="noopener noreferrer" class="text-center px-6 py-3 bg-gold text-charcoal rounded-full font-semibold text-sm hover:bg-gold-light">Swiggy</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Menu Hero -->
+  <section class="pt-32 pb-16 md:pt-40 md:pb-24 relative">
+    <div class="absolute inset-0 bg-gradient-to-b from-deep-brown/50 to-charcoal"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <span class="section-tag">Our Menu</span>
+      <h1 class="font-heading text-4xl md:text-6xl font-bold text-cream mt-4">Food & Drinks</h1>
+      <p class="text-cream/50 mt-4 max-w-xl mx-auto">North Indian • Continental • Italian • Chinese • Biryani • Fast Food • Beverages • Bar</p>
+      <div class="flex flex-wrap gap-4 justify-center mt-8">
+        <a href="https://www.zomato.com/mumbai/ots-cafe-bar-majiwada-thane-west-thane" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-3.5 bg-gold text-charcoal rounded-full font-semibold text-sm hover:bg-gold-light transition-all">
+          <i class="fas fa-shopping-bag"></i>
+          Zomato
+        </a>
+        <a href="https://www.swiggy.com/city/mumbai/ots-cafe-and-bar-thane-rest1016511" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-3.5 bg-gold text-charcoal rounded-full font-semibold text-sm hover:bg-gold-light transition-all">
+          <i class="fas fa-shopping-bag"></i>
+          Swiggy
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Content -->
+  <main class="relative pb-24">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="space-y-16 md:space-y-24">
+        
+        <!-- Starters -->
+        <section id="starters" class="scroll-reveal">
+          <h2 class="font-heading text-2xl md:text-3xl font-bold text-gold mb-8 pb-3 border-b border-gold/20">Starters</h2>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Truffle Loaded Fries</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Crispy fries, truffle oil, parmesan, herb aioli</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹349</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Smoky BBQ Wings</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Chargrilled wings, smoky BBQ glaze, ranch dip</p>
+                <span class="text-[10px] text-red-400 mt-2 inline-block">Non-Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹429</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Pesto Bruschetta</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Toasted sourdough, basil pesto, cherry tomatoes, balsamic</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹299</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Paneer Tikka</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Tandoori marinated cottage cheese, mint chutney</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹349</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Chicken Popcorn</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Crispy fried chicken bites with peri-peri dip</p>
+                <span class="text-[10px] text-red-400 mt-2 inline-block">Non-Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹329</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Chilli Paneer</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Stir-fried paneer in schezwan sauce</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹319</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- North Indian -->
+        <section id="north-indian" class="scroll-reveal">
+          <h2 class="font-heading text-2xl md:text-3xl font-bold text-gold mb-8 pb-3 border-b border-gold/20">North Indian</h2>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">OT's Butter Chicken</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Slow-cooked tandoori chicken in velvety tomato-butter gravy</p>
+                <span class="text-[10px] text-red-400 mt-2 inline-block">Non-Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹499</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Dal Makhani</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Slow-cooked black lentils, cream, butter</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹329</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Paneer Butter Masala</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Cottage cheese in rich tomato-cream gravy</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹379</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Chicken Tikka Masala</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Tandoori chicken in spiced tomato cream</p>
+                <span class="text-[10px] text-red-400 mt-2 inline-block">Non-Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹459</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Roti / Naan / Paratha</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Butter Naan, Garlic Naan, Tandoori Roti, Lachha Paratha</p>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹49 – ₹89</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Continental & Italian -->
+        <section id="continental-italian" class="scroll-reveal">
+          <h2 class="font-heading text-2xl md:text-3xl font-bold text-gold mb-8 pb-3 border-b border-gold/20">Continental & Italian</h2>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Farmhouse Wood-Fired Pizza</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Mozzarella, bell peppers, olives, mushroom, fresh basil</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹449</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Pepperoni Pizza</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Classic pepperoni, mozzarella, oregano</p>
+                <span class="text-[10px] text-red-400 mt-2 inline-block">Non-Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹469</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Herb Grilled Salmon</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Atlantic salmon, lemon-herb crust, greens, mash</p>
+                <span class="text-[10px] text-red-400 mt-2 inline-block">Non-Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹749</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Creamy Alfredo Pasta</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Fettuccine in parmesan cream sauce, garlic bread</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹399</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Aglio Olio Spaghetti</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Garlic, olive oil, chilli flakes, parsley</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹349</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Chinese & Sichuan -->
+        <section id="chinese" class="scroll-reveal">
+          <h2 class="font-heading text-2xl md:text-3xl font-bold text-gold mb-8 pb-3 border-b border-gold/20">Chinese & Sichuan</h2>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Szechuan Chicken</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Stir-fried chicken in spicy Szechuan sauce</p>
+                <span class="text-[10px] text-red-400 mt-2 inline-block">Non-Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹399</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Hakka Noodles</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Stir-fried noodles with veggies / chicken</p>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹259 – ₹329</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Kung Pao Paneer</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Paneer with peanuts, bell peppers, Szechuan peppers</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹349</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Honey Chilli Potato</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Crispy potato fingers in honey chilli sauce</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹279</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Biryani -->
+        <section id="biryani" class="scroll-reveal">
+          <h2 class="font-heading text-2xl md:text-3xl font-bold text-gold mb-8 pb-3 border-b border-gold/20">Biryani</h2>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Chicken Biryani</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Fragrant basmati rice with tender chicken, raita</p>
+                <span class="text-[10px] text-red-400 mt-2 inline-block">Non-Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹399</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Veg Biryani</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Mixed vegetables, basmati rice, raita</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹329</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Mutton Biryani</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Tender mutton pieces, aromatic rice</p>
+                <span class="text-[10px] text-red-400 mt-2 inline-block">Non-Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹499</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Fast Food -->
+        <section id="fast-food" class="scroll-reveal">
+          <h2 class="font-heading text-2xl md:text-3xl font-bold text-gold mb-8 pb-3 border-b border-gold/20">Fast Food</h2>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Classic Burger</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Crispy patty, lettuce, tomato, cheese, sauce</p>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹299</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Chicken Burger</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Crispy chicken fillet, mayo, slaw</p>
+                <span class="text-[10px] text-red-400 mt-2 inline-block">Non-Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹329</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Loaded Nachos</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Crispy nachos, cheese, salsa, sour cream, jalapeños</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹349</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Beverages -->
+        <section id="beverages" class="scroll-reveal">
+          <h2 class="font-heading text-2xl md:text-3xl font-bold text-gold mb-8 pb-3 border-b border-gold/20">Beverages</h2>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Fresh Lime Soda</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Sweet / Salt / Plain</p>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹99</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Fresh Fruit Juices</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Watermelon, Mango, Orange, Pineapple</p>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹129 – ₹179</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Iced Coffee / Tea</h4>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹149 – ₹199</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Milkshakes</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Chocolate, Vanilla, Oreo, Banana</p>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹199 – ₹249</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bar / Cocktails -->
+        <section id="bar" class="scroll-reveal">
+          <h2 class="font-heading text-2xl md:text-3xl font-bold text-gold mb-8 pb-3 border-b border-gold/20">Bar & Cocktails</h2>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">OT's Old Fashioned</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Bourbon, angostura bitters, demerara, smoked orange peel</p>
+                <span class="text-[10px] text-amber-400 mt-2 inline-block">Signature</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹549</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Espresso Martini</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Vodka, fresh espresso, Kahlúa, vanilla syrup</p>
+                <span class="text-[10px] text-amber-400 mt-2 inline-block">Signature</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹599</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Tropical Mojito</h4>
+                <p class="text-cream/40 text-sm mt-0.5">White rum, passion fruit, mint, lime, soda</p>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹449</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Margarita</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Tequila, triple sec, lime, salted rim</p>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹499</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Long Island Iced Tea</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Vodka, rum, gin, tequila, triple sec, cola</p>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹549</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Beer</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Kingfisher, Tuborg, Budweiser & more</p>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹199 – ₹399</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Desserts -->
+        <section id="desserts" class="scroll-reveal">
+          <h2 class="font-heading text-2xl md:text-3xl font-bold text-gold mb-8 pb-3 border-b border-gold/20">Desserts</h2>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Classic Tiramisu</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Mascarpone, espresso-soaked ladyfingers, cocoa</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹349</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Molten Lava Cake</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Dark chocolate fondant, vanilla ice cream</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹399</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Crème Brûlée</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Vanilla custard, caramelized sugar, berries</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹329</span>
+            </div>
+            <div class="flex justify-between items-start gap-4 py-3 border-b border-white/5">
+              <div>
+                <h4 class="font-heading font-semibold text-cream">Gulab Jamun</h4>
+                <p class="text-cream/40 text-sm mt-0.5">Warm milk dumplings in sugar syrup</p>
+                <span class="text-[10px] text-green-400 mt-2 inline-block">Veg</span>
+              </div>
+              <span class="text-gold font-semibold whitespace-nowrap">₹149</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- CTA -->
+      <div class="mt-20 text-center glass-card rounded-2xl p-10 md:p-14">
+        <h3 class="font-heading text-2xl md:text-3xl font-bold text-cream mb-3">Order for Takeaway or Delivery</h3>
+        <p class="text-cream/50 mb-6 max-w-md mx-auto">Get your favourite OT's flavours delivered to your doorstep or pick up on the go.</p>
+        <div class="flex flex-wrap gap-4 justify-center">
+          <a href="https://www.zomato.com/mumbai/ots-cafe-bar-majiwada-thane-west-thane" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-4 bg-gold text-charcoal rounded-full font-semibold hover:bg-gold-light transition-all">
+            <i class="fas fa-shopping-bag"></i>
+            Order on Zomato
+          </a>
+          <a href="https://www.swiggy.com/city/mumbai/ots-cafe-and-bar-thane-rest1016511" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-4 bg-gold text-charcoal rounded-full font-semibold hover:bg-gold-light transition-all">
+            <i class="fas fa-shopping-bag"></i>
+            Order on Swiggy
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/5 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
+        <a href="index.html" class="flex items-center gap-2">
+          <span class="text-gold font-heading text-xl font-bold">OT's</span>
+          <span class="text-cream/30 text-xs tracking-wider uppercase">Cafe & Bar</span>
+        </a>
+        <div class="flex gap-6">
+          <a href="index.html" class="text-cream/40 text-sm hover:text-gold">Home</a>
+          <a href="index.html#reserve" class="text-cream/40 text-sm hover:text-gold">Reserve</a>
+          <a href="index.html#contact" class="text-cream/40 text-sm hover:text-gold">Contact</a>
+          <a href="https://www.zomato.com/mumbai/ots-cafe-bar-majiwada-thane-west-thane" target="_blank" rel="noopener noreferrer" class="text-cream/40 text-sm hover:text-gold">Zomato</a>
+          <a href="https://www.swiggy.com/city/mumbai/ots-cafe-and-bar-thane-rest1016511" target="_blank" rel="noopener noreferrer" class="text-cream/40 text-sm hover:text-gold">Swiggy</a>
+        </div>
+      </div>
+      <p class="text-cream/25 text-xs mt-8 text-center">&copy; 2026 OT's Cafe & Bar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const hamburger = mobileBtn?.querySelector('.hamburger');
+      if (mobileBtn && hamburger) {
+        mobileBtn.addEventListener('click', () => {
+          hamburger.classList.toggle('active');
+          mobileMenu.classList.toggle('mobile-menu-hidden');
+          mobileMenu.classList.toggle('mobile-menu-visible');
+        });
+      }
+      const revealElements = document.querySelectorAll('.scroll-reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) entry.target.classList.add('revealed');
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+      revealElements.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
